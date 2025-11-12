@@ -1,0 +1,53 @@
+# 编译输出目录
+out/
+build/
+KernelSU-Next/
+
+# 内核编译产物
+*.o
+*.ko
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+.*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+
+# 配置文件
+.config
+.config.old
+*.config
+
+# 备份文件
+*~
+*.bak
+*.orig
+*.rej
+
+# 日志文件
+*.log
+*.dmesg
+
+# 临时文件
+*.tmp
+*.temp
+
+# 版本控制IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 其他构建产物
+*.dtb
+*.dtbo
+*.img
+*.zip
+*.tar
+*.gz
